@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joosuw.github.io/lecaihui-h5-showcase/sitemap.xml

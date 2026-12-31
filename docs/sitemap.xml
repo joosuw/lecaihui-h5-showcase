@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://joosuw.github.io/lecaihui-h5-showcase/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://joosuw.github.io/lecaihui-h5-showcase/assets/cover.png</image:loc>
+      <image:title>最新合买源码功能展示</image:title>
+      <image:caption>乐彩汇合买系统移动端 H5 功能与页面展示</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://joosuw.github.io/lecaihui-h5-showcase/screenshots/09-group-buy.png</image:loc>
+      <image:title>最新合买源码功能展示：合买大厅页面截图</image:title>
+      <image:caption>合买大厅展示认购进度、方案金额、每份金额和方案倍数</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://joosuw.github.io/lecaihui-h5-showcase/screenshots/10-group-detail.png</image:loc>
+      <image:title>合买方案详情与立即认购页面截图</image:title>
+      <image:caption>合买方案详情展示方案号、认购进度、投注内容和立即认购</image:caption>
+    </image:image>
+  </url>
+</urlset>
